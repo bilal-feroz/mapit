@@ -1,5 +1,5 @@
 # 🗺️ mapit  
-**An Interactive Digital Wayfinding Kiosk Prototype**
+**An Interactive Digital Wayfinding/ indoor map Kiosk Prototype**
 
 ---
 
